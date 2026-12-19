@@ -8,6 +8,10 @@ Dafür habe ich eine Pipeline in R aufgebaut, die Artikeldaten abruft, verarbeit
 
 Das Projekt ist ein **Prototyp**, kein veröffentlichungsfertiges journalistisches Produkt.
 
+## Entstehung des Projekts
+
+UPDATA entstand zunächst im Rahmen eines universitären Projekts als internationaler Datenjournalismus-Newsletter mit zusätzlicher LLM-gestützter Fit-Bewertung der Artikel. Für das vorliegende Repository habe ich den Prototyp überarbeitet und auf deutsche Datenredaktionen ausgerichtet. Die Fit-Bewertung entfällt hier. 
+
 ## Welche Medien werden berücksichtigt?
 
 Aktuell umfasst UPDATA fünf deutsche Nachrichtenmedien:
